@@ -219,7 +219,7 @@ GEM
     nokogiri (1.19.7-x86_64-linux-musl)
       racc (~> 1.4)
     ostruct (0.6.3)
-    pagy (43.8.1)
+    pagy (43.9.0)
       json
       uri
       yaml
@@ -387,7 +387,7 @@ GEM
     unicode-display_width (3.2.0)
       unicode-emoji (~> 4.1)
     unicode-emoji (4.1.0)
-    uri (1.1.2)
+    uri (1.1.4)
     useragent (0.16.11)
     web-console (4.3.0)
       actionview (>= 8.0.0)
@@ -422,7 +422,7 @@ DEPENDENCIES
   image_processing (~> 2.2)
   jbuilder
   kamal
-  pagy (~> 43.8)
+  pagy (~> 43.9)
   propshaft
   puma (>= 5.0)
   rails (~> 8.1.4)
